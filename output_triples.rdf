@@ -1,0 +1,82 @@
+@prefix ex: <http://example.org/ontology#> .
+
+ex:Ananya a ex:Patient ;
+    ex:hasAppointment ex:Ananya_Appointment_2024-11-06 .
+
+ex:Divya a ex:Patient ;
+    ex:hasAppointment ex:Divya_Appointment_2024-10-20 .
+
+ex:Dr._Aditi_Sharma a ex:Doctor ;
+    ex:specializedIn "Dermatology" ;
+    ex:worksAt "IITM_Hospital" .
+
+ex:Dr._Mukesh a ex:Doctor ;
+    ex:specializedIn "Endocrinology" ;
+    ex:worksAt "IITM_Hospital" .
+
+ex:Dr._Priya_Singh a ex:Doctor ;
+    ex:specializedIn "Orthopedics" ;
+    ex:worksAt "City_Hospital" .
+
+ex:Dr._Raj_Kumar a ex:Doctor ;
+    ex:specializedIn "Cardiology" ;
+    ex:worksAt "IITM_Hospital" .
+
+ex:Dr._Saraswati a ex:Doctor ;
+    ex:specializedIn "Neurology" ;
+    ex:worksAt "IITM_Hospital" .
+
+ex:Manish a ex:Patient ;
+    ex:hasAppointment ex:Manish_Appointment_2024-11-03 .
+
+ex:Ramesh a ex:Patient ;
+    ex:hasAppointment ex:Ramesh_Appointment_2024-11-15 .
+
+ex:Rohan a ex:Patient ;
+    ex:hasAppointment ex:Rohan_Appointment_2024-11-05 .
+
+ex:Ananya_Appointment_2024-11-06 ex:appointmentDate "2024-11-06" ;
+    ex:appointmentTime "11:30 AM" ;
+    ex:hasDoctor ex:Dr._Kavita_Nair ;
+    ex:resultsIn "MedicalRecord22" .
+
+ex:Divya_Appointment_2024-10-20 ex:appointmentDate "2024-10-20" ;
+    ex:appointmentTime "2:00 PM" ;
+    ex:hasDoctor ex:Dr._Nikhil_Shah ;
+    ex:resultsIn "MedicalRecord21" .
+
+ex:Dr._Anjali_Mehta a ex:Doctor ;
+    ex:specializedIn "Pediatrics" ;
+    ex:worksAt "City_Hospital" .
+
+ex:Dr._Arjun_Desai a ex:Doctor ;
+    ex:specializedIn "Pulmonology" ;
+    ex:worksAt "IITM_Hospital" .
+
+ex:Dr._Kavita_Nair a ex:Doctor ;
+    ex:specializedIn "Oncology" ;
+    ex:worksAt "City_Hospital" .
+
+ex:Dr._Maya_Kapoor a ex:Doctor ;
+    ex:specializedIn "Gastroenterology" ;
+    ex:worksAt "City_Hospital" .
+
+ex:Dr._Nikhil_Shah a ex:Doctor ;
+    ex:specializedIn "Rheumatology" ;
+    ex:worksAt "IITM_Hospital" .
+
+ex:Manish_Appointment_2024-11-03 ex:appointmentDate "2024-11-03" ;
+    ex:appointmentTime "10:00 AM" ;
+    ex:hasDoctor ex:Dr._Arjun_Desai ;
+    ex:resultsIn "MedicalRecord20" .
+
+ex:Ramesh_Appointment_2024-11-15 ex:appointmentDate "2024-11-15" ;
+    ex:appointmentTime "1:00 PM" ;
+    ex:hasDoctor ex:Dr._Maya_Kapoor ;
+    ex:resultsIn "MedicalRecord23" .
+
+ex:Rohan_Appointment_2024-11-05 ex:appointmentDate "2024-11-05" ;
+    ex:appointmentTime "2:00 PM" ;
+    ex:hasDoctor ex:Dr._Anjali_Mehta ;
+    ex:resultsIn "MedicalRecord4" .
+

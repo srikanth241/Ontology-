@@ -1,0 +1,96 @@
+<Hospital>
+    <Employee>
+        <Doctor>
+            <name>Dr. Raj Kumar</name>
+            <specializedIn>Cardiology</specializedIn>
+            <worksAt>IITM_Hospital</worksAt>
+        </Doctor>
+        <Doctor>
+            <name>Dr. Mukesh</name>
+            <specializedIn>Endocrinology</specializedIn>
+            <worksAt>IITM_Hospital</worksAt>
+        </Doctor>
+        <Nurse>
+            <name>Laila</name>
+            <assists>Dr. Saraswati</assists>
+            <worksAt>IITM_Hospital</worksAt>
+        </Nurse>
+    </Employee>
+    
+    <Department>
+        <name>Emergency</name>
+        <locatedIn>IITM_Hospital</locatedIn>
+    </Department>
+    
+    <Patient>
+        <name>Sravan</name>
+        <appointment>
+            <date>2024-09-29</date>
+            <time>10:00 AM</time>
+            <doctor>Dr. Raj Kumar</doctor>
+            <resultsIn>MedicalRecord1</resultsIn>
+        </appointment>
+        <medicalRecord>
+            <diagnosis>Flu</diagnosis>
+            <treatment>
+                <type>Vaccination</type>
+                <prescription>
+                    <name>FluVaccine</name>
+                    <dosage>One dose</dosage>
+                </prescription>
+            </treatment>
+        </medicalRecord>
+        <insurance>
+            <provider>InsuranceProvider1</provider>
+            <policyNumber>123456789</policyNumber>
+        </insurance>
+    </Patient>
+    
+    <Patient>
+        <name>Murthy</name>
+        <appointment>
+            <date>2024-09-28</date>
+            <time>11:00 AM</time>
+            <doctor>Dr. Mukesh</doctor>
+            <resultsIn>MedicalRecord2</resultsIn>
+        </appointment>
+        <medicalRecord>
+            <diagnosis>Diabetes</diagnosis>
+            <treatment>
+                <type>Medication</type>
+                <prescription>
+                    <name>Insulin</name>
+                    <dosage>10 units daily</dosage>
+                </prescription>
+            </treatment>
+        </medicalRecord>
+        <insurance>
+            <provider>InsuranceProvider2</provider>
+            <policyNumber>987654321</policyNumber>
+        </insurance>
+    </Patient>
+
+    <Patient>
+        <name>Kalyan</name>
+        <appointment>
+            <date>2024-09-30</date>
+            <time>9:00 AM</time>
+            <doctor>Dr. Saraswati</doctor>
+            <resultsIn>MedicalRecord3</resultsIn>
+        </appointment>
+        <medicalRecord>
+            <diagnosis>Hypertension</diagnosis>
+            <treatment>
+                <type>Medication</type>
+                <prescription>
+                    <name>Antihypertensive</name>
+                    <dosage>50 mg daily</dosage>
+                </prescription>
+            </treatment>
+        </medicalRecord>
+        <insurance>
+            <provider>InsuranceProvider3</provider>
+            <policyNumber>555666777</policyNumber>
+        </insurance>
+    </Patient>
+</Hospital>

@@ -1,0 +1,28 @@
+<!ELEMENT Hospital (Employee+, Department+, Patient+)>
+<!ELEMENT Employee (Doctor | Nurse | Staff)>
+<!ELEMENT Doctor (name, specializedIn, worksAt)>
+<!ELEMENT Nurse (name, assists, worksAt)>
+<!ELEMENT Staff (name, worksAt)>
+<!ELEMENT Patient (name, appointment+, medicalRecord+, insurance)>
+<!ELEMENT Appointment (doctor, date, time, resultsIn)>
+<!ELEMENT MedicalRecord (diagnosis, treatment+)>
+<!ELEMENT Treatment (type, prescription?)>
+<!ELEMENT Prescription (name, dosage)>
+<!ELEMENT Diagnosis (type)>
+<!ELEMENT Department (name, locatedIn)>
+<!ELEMENT Insurance (provider, policyNumber)>
+
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT specializedIn (#PCDATA)>
+<!ELEMENT worksAt (#PCDATA)>
+<!ELEMENT assists (#PCDATA)>
+<!ELEMENT appointment (#PCDATA)>
+<!ELEMENT date (#PCDATA)>
+<!ELEMENT time (#PCDATA)>
+<!ELEMENT resultsIn (#PCDATA)>
+<!ELEMENT diagnosis (#PCDATA)>
+<!ELEMENT type (#PCDATA)>
+<!ELEMENT treatment (#PCDATA)>
+<!ELEMENT prescription (#PCDATA)>
+<!ELEMENT provider (#PCDATA)>
+<!ELEMENT policyNumber (#PCDATA)>

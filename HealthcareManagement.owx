@@ -1,0 +1,825 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2">
+    <Prefix name="" IRI="http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#AcuteCondition"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Appointment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ChronicCondition"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Department"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Diagnosis"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Doctor"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Employee"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Hospital"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Injury"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Insurance"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MedicalRecord"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Medication"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#MentalHealthCondition"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Nurse"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Patient"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Prescription"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Room"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Staff"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Surgery"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Therapy"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TimeSlot"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Treatment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Vaccination"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#appointmentScheduledIn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#assignedToRoom"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#assists"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#attendsAppointment"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#coveredBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#diagnosedWith"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasAppointment"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasEmployee"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isAppointmentOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isAttendedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isEmployeeOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#isTreatedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#locatedIn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#prescribedby"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#prescribes"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#receivesTreatment"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#resultOf"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#resultsIn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#specializedIn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#treatedAt"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#treatsPatient"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#worksAt"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasPolicyNumber"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasTime"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Appointment1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Appointment2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Appointment3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Cancer"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Cardiology"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Childcare"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Depression"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Diabetes"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Dr.Mustaq"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Dr_RajKumar"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Emergency"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Gynachology"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Hypertension"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#IITB_Hospital"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#IITM_Hospital"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MedeicalRecord1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MedeicalRecord2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MedeicalRecord3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Orthopedic"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Prescription1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Prescription2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Prescription3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Radiology"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Raj_Kumari"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Sagar"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Sravan"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Srikanth"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TB"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Treatment1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Treatment2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Treatment3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#timeslot1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#timeslot2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#timeslot3"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#timeslot4"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#timeslot5"/>
+    </Declaration>
+    <Declaration>
+        <Datatype abbreviatedIRI="xsd:date"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="#Appointment"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#appointmentScheduledIn"/>
+            <Class IRI="#TimeSlot"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Appointment"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#isAppointmentOf"/>
+            <Class IRI="#Patient"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Appointment"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#isAttendedBy"/>
+            <Class IRI="#Doctor"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Appointment"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#resultsIn"/>
+            <Class IRI="#MedicalRecord"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Appointment"/>
+        <ObjectExactCardinality cardinality="1">
+            <ObjectProperty IRI="#isAppointmentOf"/>
+            <Class IRI="#Patient"/>
+        </ObjectExactCardinality>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Appointment"/>
+        <ObjectExactCardinality cardinality="1">
+            <ObjectProperty IRI="#isAttendedBy"/>
+            <Class IRI="#Doctor"/>
+        </ObjectExactCardinality>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Department"/>
+        <ObjectExactCardinality cardinality="1">
+            <ObjectProperty IRI="#locatedIn"/>
+            <Class IRI="#Hospital"/>
+        </ObjectExactCardinality>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Doctor"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#specializedIn"/>
+            <Class IRI="#Department"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Doctor"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#treatsPatient"/>
+            <Class IRI="#Patient"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Doctor"/>
+        <ObjectMaxCardinality cardinality="100">
+            <ObjectProperty IRI="#attendsAppointment"/>
+            <Class IRI="#Appointment"/>
+        </ObjectMaxCardinality>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Employee"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#worksAt"/>
+            <Class IRI="#Hospital"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Hospital"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasEmployee"/>
+            <Class IRI="#Doctor"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Hospital"/>
+        <ObjectMinCardinality cardinality="1">
+            <ObjectProperty IRI="#hasEmployee"/>
+            <Class IRI="#Doctor"/>
+        </ObjectMinCardinality>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#MedicalRecord"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#resultOf"/>
+            <Class IRI="#Appointment"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#MedicalRecord"/>
+        <ObjectExactCardinality cardinality="1">
+            <ObjectProperty IRI="#isAppointmentOf"/>
+            <Class IRI="#Appointment"/>
+        </ObjectExactCardinality>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Nurse"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#assists"/>
+            <Class IRI="#Doctor"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Nurse"/>
+        <ObjectExactCardinality cardinality="1">
+            <ObjectProperty IRI="#worksAt"/>
+            <Class IRI="#Hospital"/>
+        </ObjectExactCardinality>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Nurse"/>
+        <ObjectMaxCardinality cardinality="5">
+            <ObjectProperty IRI="#assignedToRoom"/>
+            <Class IRI="#Room"/>
+        </ObjectMaxCardinality>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Patient"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#hasAppointment"/>
+            <Class IRI="#Appointment"/>
+        </ObjectSomeValuesFrom>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Patient"/>
+        <ObjectMinCardinality cardinality="1">
+            <ObjectProperty IRI="#hasAppointment"/>
+            <Class IRI="#Appointment"/>
+        </ObjectMinCardinality>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Patient"/>
+        <ObjectMinCardinality cardinality="1">
+            <ObjectProperty IRI="#receivesTreatment"/>
+            <Class IRI="#Treatment"/>
+        </ObjectMinCardinality>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Patient"/>
+        <ObjectMaxCardinality cardinality="1">
+            <ObjectProperty IRI="#assignedToRoom"/>
+            <Class IRI="#Room"/>
+        </ObjectMaxCardinality>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Prescription"/>
+        <ObjectExactCardinality cardinality="1">
+            <ObjectProperty IRI="#prescribedby"/>
+            <Class IRI="#Doctor"/>
+        </ObjectExactCardinality>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="#AcuteCondition"/>
+        <Class IRI="#Diagnosis"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ChronicCondition"/>
+        <Class IRI="#Diagnosis"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Doctor"/>
+        <Class IRI="#Employee"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Injury"/>
+        <Class IRI="#Diagnosis"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Medication"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#MentalHealthCondition"/>
+        <Class IRI="#Diagnosis"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Nurse"/>
+        <Class IRI="#Employee"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Staff"/>
+        <Class IRI="#Employee"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Surgery"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Therapy"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Vaccination"/>
+        <Class IRI="#Treatment"/>
+    </SubClassOf>
+    <ClassAssertion>
+        <Class IRI="#Appointment"/>
+        <NamedIndividual IRI="#Appointment1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Appointment"/>
+        <NamedIndividual IRI="#Appointment2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Appointment"/>
+        <NamedIndividual IRI="#Appointment3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Diagnosis"/>
+        <NamedIndividual IRI="#Cancer"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Department"/>
+        <NamedIndividual IRI="#Cardiology"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Department"/>
+        <NamedIndividual IRI="#Childcare"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Diagnosis"/>
+        <NamedIndividual IRI="#Depression"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Diagnosis"/>
+        <NamedIndividual IRI="#Diabetes"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Doctor"/>
+        <NamedIndividual IRI="#Dr.Mustaq"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Doctor"/>
+        <NamedIndividual IRI="#Dr_RajKumar"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Department"/>
+        <NamedIndividual IRI="#Emergency"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Department"/>
+        <NamedIndividual IRI="#Gynachology"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Diagnosis"/>
+        <NamedIndividual IRI="#Hypertension"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Hospital"/>
+        <NamedIndividual IRI="#IITB_Hospital"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Employee"/>
+        <NamedIndividual IRI="#IITM_Hospital"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Hospital"/>
+        <NamedIndividual IRI="#IITM_Hospital"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#MedicalRecord"/>
+        <NamedIndividual IRI="#MedeicalRecord1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#MedicalRecord"/>
+        <NamedIndividual IRI="#MedeicalRecord2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#MedicalRecord"/>
+        <NamedIndividual IRI="#MedeicalRecord3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Department"/>
+        <NamedIndividual IRI="#Orthopedic"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Prescription"/>
+        <NamedIndividual IRI="#Prescription1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Prescription"/>
+        <NamedIndividual IRI="#Prescription2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Prescription"/>
+        <NamedIndividual IRI="#Prescription3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Department"/>
+        <NamedIndividual IRI="#Radiology"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Nurse"/>
+        <NamedIndividual IRI="#Raj_Kumari"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Nurse"/>
+        <NamedIndividual IRI="#Sagar"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Patient"/>
+        <NamedIndividual IRI="#Sravan"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Patient"/>
+        <NamedIndividual IRI="#Srikanth"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Diagnosis"/>
+        <NamedIndividual IRI="#TB"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Treatment"/>
+        <NamedIndividual IRI="#Treatment1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Treatment"/>
+        <NamedIndividual IRI="#Treatment2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Treatment"/>
+        <NamedIndividual IRI="#Treatment3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#TimeSlot"/>
+        <NamedIndividual IRI="#timeslot1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#TimeSlot"/>
+        <NamedIndividual IRI="#timeslot2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#TimeSlot"/>
+        <NamedIndividual IRI="#timeslot3"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#TimeSlot"/>
+        <NamedIndividual IRI="#timeslot4"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#TimeSlot"/>
+        <NamedIndividual IRI="#timeslot5"/>
+    </ClassAssertion>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#attendsAppointment"/>
+        <ObjectProperty IRI="#isAttendedBy"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#hasAppointment"/>
+        <ObjectProperty IRI="#isAppointmentOf"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#isEmployeeOf"/>
+        <ObjectProperty IRI="#worksAt"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#isTreatedBy"/>
+        <ObjectProperty IRI="#treatsPatient"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#prescribedby"/>
+        <ObjectProperty IRI="#prescribes"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#resultOf"/>
+        <ObjectProperty IRI="#resultsIn"/>
+    </InverseObjectProperties>
+    <InverseFunctionalObjectProperty>
+        <ObjectProperty IRI="#prescribes"/>
+    </InverseFunctionalObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#appointmentScheduledIn"/>
+        <Class IRI="#Appointment"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#assignedToRoom"/>
+        <ObjectUnionOf>
+            <Class IRI="#Nurse"/>
+            <Class IRI="#Patient"/>
+        </ObjectUnionOf>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#assists"/>
+        <Class IRI="#Nurse"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#attendsAppointment"/>
+        <Class IRI="#Doctor"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#coveredBy"/>
+        <Class IRI="#Patient"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#diagnosedWith"/>
+        <Class IRI="#Patient"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasAppointment"/>
+        <Class IRI="#Patient"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasEmployee"/>
+        <Class IRI="#Hospital"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#locatedIn"/>
+        <Class IRI="#Department"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#prescribes"/>
+        <Class IRI="#Doctor"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#receivesTreatment"/>
+        <Class IRI="#Patient"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#resultsIn"/>
+        <Class IRI="#Appointment"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#specializedIn"/>
+        <Class IRI="#Doctor"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#treatedAt"/>
+        <Class IRI="#Patient"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#treatsPatient"/>
+        <Class IRI="#Doctor"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#worksAt"/>
+        <Class IRI="#Employee"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#appointmentScheduledIn"/>
+        <Class IRI="#TimeSlot"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#assignedToRoom"/>
+        <Class IRI="#Room"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#assists"/>
+        <Class IRI="#Doctor"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#attendsAppointment"/>
+        <Class IRI="#Appointment"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#coveredBy"/>
+        <Class IRI="#Insurance"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#diagnosedWith"/>
+        <Class IRI="#Diagnosis"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasAppointment"/>
+        <Class IRI="#Appointment"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasEmployee"/>
+        <Class IRI="#Employee"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#locatedIn"/>
+        <Class IRI="#Hospital"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#prescribes"/>
+        <Class IRI="#Prescription"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#receivesTreatment"/>
+        <Class IRI="#Treatment"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#resultsIn"/>
+        <Class IRI="#MedicalRecord"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#specializedIn"/>
+        <Class IRI="#Department"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#treatedAt"/>
+        <Class IRI="#Hospital"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#treatsPatient"/>
+        <Class IRI="#Patient"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#worksAt"/>
+        <Class IRI="#Hospital"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasDate"/>
+        <Class IRI="#Appointment"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasName"/>
+        <ObjectUnionOf>
+            <Class IRI="#Doctor"/>
+            <Class IRI="#Nurse"/>
+            <Class IRI="#Patient"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasPolicyNumber"/>
+        <Class IRI="#Insurance"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasTime"/>
+        <Class IRI="#TimeSlot"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasDate"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasPolicyNumber"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasTime"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

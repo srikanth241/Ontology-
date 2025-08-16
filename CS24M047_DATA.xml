@@ -1,0 +1,242 @@
+<!DOCTYPE Hospital SYSTEM "a2.dtd">
+<Hospital>
+    <!-- Original Doctors -->
+    <Doctor>
+        <name>Dr. Anjali Mehta</name>
+        <specializedIn>Pediatrics</specializedIn>
+        <worksAt>City_Hospital</worksAt>
+    </Doctor>
+
+    <Doctor>
+        <name>Dr. Raj Kumar</name>
+        <specializedIn>Cardiology</specializedIn>
+        <worksAt>IITM_Hospital</worksAt>
+    </Doctor>
+
+    <Doctor>
+        <name>Dr. Mukesh</name>
+        <specializedIn>Endocrinology</specializedIn>
+        <worksAt>IITM_Hospital</worksAt>
+    </Doctor>
+
+    <Doctor>
+        <name>Dr. Saraswati</name>
+        <specializedIn>Neurology</specializedIn>
+        <worksAt>IITM_Hospital</worksAt>
+    </Doctor>
+
+    <Doctor>
+        <name>Dr. Priya Singh</name>
+        <specializedIn>Orthopedics</specializedIn>
+        <worksAt>City_Hospital</worksAt>
+    </Doctor>
+
+    <Doctor>
+        <name>Dr. Aditi Sharma</name>
+        <specializedIn>Dermatology</specializedIn>
+        <worksAt>IITM_Hospital</worksAt>
+    </Doctor>
+
+    <!-- Additional Doctors -->
+    <Doctor>
+        <name>Dr. Maya Kapoor</name>
+        <specializedIn>Gastroenterology</specializedIn>
+        <worksAt>City_Hospital</worksAt>
+    </Doctor>
+
+    <Doctor>
+        <name>Dr. Arjun Desai</name>
+        <specializedIn>Pulmonology</specializedIn>
+        <worksAt>IITM_Hospital</worksAt>
+    </Doctor>
+
+    <Doctor>
+        <name>Dr. Kavita Nair</name>
+        <specializedIn>Oncology</specializedIn>
+        <worksAt>City_Hospital</worksAt>
+    </Doctor>
+
+    <Doctor>
+        <name>Dr. Nikhil Shah</name>
+        <specializedIn>Rheumatology</specializedIn>
+        <worksAt>IITM_Hospital</worksAt>
+    </Doctor>
+
+    <!-- Original Nurses -->
+    <Employee>
+        <Nurse>
+            <name>Laila</name>
+            <assists>Dr. Saraswati</assists>
+            <worksAt>IITM_Hospital</worksAt>
+        </Nurse>
+    </Employee>
+
+    <Employee>
+        <Nurse>
+            <name>Riya</name>
+            <assists>Dr. Aditi Sharma</assists>
+            <worksAt>IITM_Hospital</worksAt>
+        </Nurse>
+    </Employee>
+
+    <!-- Additional Nurses -->
+    <Employee>
+        <Nurse>
+            <name>Sara</name>
+            <assists>Dr. Nikhil Shah</assists>
+            <worksAt>IITM_Hospital</worksAt>
+        </Nurse>
+    </Employee>
+
+    <Employee>
+        <Nurse>
+            <name>Mona</name>
+            <assists>Dr. Maya Kapoor</assists>
+            <worksAt>City_Hospital</worksAt>
+        </Nurse>
+    </Employee>
+
+    <!-- Original Departments -->
+    <Department>
+        <name>Emergency</name>
+        <locatedIn>IITM_Hospital</locatedIn>
+    </Department>
+
+    <Department>
+        <name>Oncology</name>
+        <locatedIn>City_Hospital</locatedIn>
+    </Department>
+
+    <!-- Additional Departments -->
+    <Department>
+        <name>Gastroenterology</name>
+        <locatedIn>City_Hospital</locatedIn>
+    </Department>
+
+    <Department>
+        <name>Pulmonology</name>
+        <locatedIn>IITM_Hospital</locatedIn>
+    </Department>
+
+    <!-- Original Patients -->
+    <Patient>
+        <name>Rohan</name>
+        <Appointment>
+            <doctor>Dr. Anjali Mehta</doctor>
+            <date>2024-11-05</date>
+            <time>2:00 PM</time>
+            <resultsIn>MedicalRecord4</resultsIn>
+        </Appointment>
+        <MedicalRecord>
+            <diagnosis>Chickenpox</diagnosis>
+            <Treatment>
+                <type>Antiviral Medication</type>
+                <Prescription>
+                    <name>Acyclovir</name>
+                    <dosage>400 mg, 3 times daily</dosage>
+                </Prescription>
+            </Treatment>
+        </MedicalRecord>
+        <Insurance>
+            <provider>InsuranceProvider4</provider>
+            <policyNumber>223344556</policyNumber>
+        </Insurance>
+    </Patient>
+
+    <!-- Additional Patients -->
+    <Patient>
+        <name>Manish</name>
+        <Appointment>
+            <doctor>Dr. Arjun Desai</doctor>
+            <date>2024-11-03</date>
+            <time>10:00 AM</time>
+            <resultsIn>MedicalRecord20</resultsIn>
+        </Appointment>
+        <MedicalRecord>
+            <diagnosis>Bronchitis</diagnosis>
+            <Treatment>
+                <type>Antibiotic</type>
+                <Prescription>
+                    <name>Azithromycin</name>
+                    <dosage>250 mg daily for 5 days</dosage>
+                </Prescription>
+            </Treatment>
+        </MedicalRecord>
+        <Insurance>
+            <provider>InsuranceProvider5</provider>
+            <policyNumber>334455667</policyNumber>
+        </Insurance>
+    </Patient>
+
+    <Patient>
+        <name>Divya</name>
+        <Appointment>
+            <doctor>Dr. Nikhil Shah</doctor>
+            <date>2024-10-20</date>
+            <time>2:00 PM</time>
+            <resultsIn>MedicalRecord21</resultsIn>
+        </Appointment>
+        <MedicalRecord>
+            <diagnosis>Rheumatoid Arthritis</diagnosis>
+            <Treatment>
+                <type>Anti-inflammatory Medication</type>
+                <Prescription>
+                    <name>Methotrexate</name>
+                    <dosage>15 mg once weekly</dosage>
+                </Prescription>
+            </Treatment>
+        </MedicalRecord>
+        <Insurance>
+            <provider>InsuranceProvider6</provider>
+            <policyNumber>778899001</policyNumber>
+        </Insurance>
+    </Patient>
+
+    <Patient>
+        <name>Ananya</name>
+        <Appointment>
+            <doctor>Dr. Kavita Nair</doctor>
+            <date>2024-11-06</date>
+            <time>11:30 AM</time>
+            <resultsIn>MedicalRecord22</resultsIn>
+        </Appointment>
+        <MedicalRecord>
+            <diagnosis>Skin Allergy</diagnosis>
+            <Treatment>
+                <type>Antihistamine</type>
+                <Prescription>
+                    <name>Loratadine</name>
+                    <dosage>10 mg once daily</dosage>
+                </Prescription>
+            </Treatment>
+        </MedicalRecord>
+        <Insurance>
+            <provider>InsuranceProvider7</provider>
+            <policyNumber>445566778</policyNumber>
+        </Insurance>
+    </Patient>
+
+    <Patient>
+        <name>Ramesh</name>
+        <Appointment>
+            <doctor>Dr. Maya Kapoor</doctor>
+            <date>2024-11-15</date>
+            <time>1:00 PM</time>
+            <resultsIn>MedicalRecord23</resultsIn>
+        </Appointment>
+        <MedicalRecord>
+            <diagnosis>Irritable Bowel Syndrome (IBS)</diagnosis>
+            <Treatment>
+                <type>Medication</type>
+                <Prescription>
+                    <name>Dicyclomine</name>
+                    <dosage>20 mg twice daily as needed</dosage>
+                </Prescription>
+            </Treatment>
+        </MedicalRecord>
+        <Insurance>
+            <provider>InsuranceProvider3</provider>
+            <policyNumber>998877665</policyNumber>
+        </Insurance>
+    </Patient>
+</Hospital>

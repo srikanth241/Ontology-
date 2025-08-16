@@ -1,0 +1,186 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.example.com/healthcare#"
+     xml:base="http://www.example.com/healthcare"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:healthcare="http://www.example.com/healthcare#">
+     
+    <owl:Ontology rdf:about="http://www.example.com/healthcare"/>
+
+    <!-- Classes -->
+    <owl:Class rdf:about="healthcare:Hospital"/>
+    <owl:Class rdf:about="healthcare:Department"/>
+    <owl:Class rdf:about="healthcare:Employee"/>
+    <owl:Class rdf:about="healthcare:Doctor">
+        <rdfs:subClassOf rdf:resource="healthcare:Employee"/>
+    </owl:Class>
+    <owl:Class rdf:about="healthcare:Nurse">
+        <rdfs:subClassOf rdf:resource="healthcare:Employee"/>
+    </owl:Class>
+    <owl:Class rdf:about="healthcare:Staff">
+        <rdfs:subClassOf rdf:resource="healthcare:Employee"/>
+    </owl:Class>
+    <owl:Class rdf:about="healthcare:Patient"/>
+    <owl:Class rdf:about="healthcare:Appointment"/>
+    <owl:Class rdf:about="healthcare:MedicalRecord"/>
+    <owl:Class rdf:about="healthcare:Diagnosis"/>
+    <owl:Class rdf:about="healthcare:Treatment"/>
+    <owl:Class rdf:about="healthcare:Prescription"/>
+    <owl:Class rdf:about="healthcare:Insurance"/>
+    <owl:Class rdf:about="healthcare:TimeSlot"/>
+
+    <!-- Object Properties -->
+    <owl:ObjectProperty rdf:about="healthcare:hasEmployee">
+        <rdfs:domain rdf:resource="healthcare:Hospital"/>
+        <rdfs:range rdf:resource="healthcare:Employee"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="healthcare:worksAt">
+        <rdfs:domain rdf:resource="healthcare:Employee"/>
+        <rdfs:range rdf:resource="healthcare:Hospital"/>
+        <owl:inverseOf rdf:resource="healthcare:hasEmployee"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="healthcare:hasAppointment">
+        <rdfs:domain rdf:resource="healthcare:Patient"/>
+        <rdfs:range rdf:resource="healthcare:Appointment"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="healthcare:attendsAppointment">
+        <rdfs:domain rdf:resource="healthcare:Doctor"/>
+        <rdfs:range rdf:resource="healthcare:Appointment"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="healthcare:resultsIn">
+        <rdfs:domain rdf:resource="healthcare:Appointment"/>
+        <rdfs:range rdf:resource="healthcare:MedicalRecord"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="healthcare:diagnosedWith">
+        <rdfs:domain rdf:resource="healthcare:Patient"/>
+        <rdfs:range rdf:resource="healthcare:Diagnosis"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="healthcare:receivesTreatment">
+        <rdfs:domain rdf:resource="healthcare:Patient"/>
+        <rdfs:range rdf:resource="healthcare:Treatment"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="healthcare:prescribes">
+        <rdfs:domain rdf:resource="healthcare:Doctor"/>
+        <rdfs:range rdf:resource="healthcare:Prescription"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="healthcare:coveredBy">
+        <rdfs:domain rdf:resource="healthcare:Patient"/>
+        <rdfs:range rdf:resource="healthcare:Insurance"/>
+    </owl:ObjectProperty>
+
+    <!-- Individuals -->
+    <!-- Hospital Individual -->
+    <owl:NamedIndividual rdf:about="healthcare:IITM_Hospital">
+        <rdf:type rdf:resource="healthcare:Hospital"/>
+    </owl:NamedIndividual>
+
+    <!-- Department Individuals -->
+    <owl:NamedIndividual rdf:about="healthcare:Cardiology">
+        <rdf:type rdf:resource="healthcare:Department"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="healthcare:Emergency">
+        <rdf:type rdf:resource="healthcare:Department"/>
+    </owl:NamedIndividual>
+
+    <!-- Employee Individuals -->
+    <owl:NamedIndividual rdf:about="healthcare:Dr_Raj_Kumar">
+        <rdf:type rdf:resource="healthcare:Doctor"/>
+        <healthcare:specializedIn rdf:resource="healthcare:Cardiology"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="healthcare:Sagar">
+        <rdf:type rdf:resource="healthcare:Nurse"/>
+        <healthcare:worksAt rdf:resource="healthcare:IITM_Hospital"/>
+    </owl:NamedIndividual>
+
+    <!-- Patient Individuals -->
+    <owl:NamedIndividual rdf:about="healthcare:Sravan">
+        <rdf:type rdf:resource="healthcare:Patient"/>
+        <healthcare:hasAppointment rdf:resource="healthcare:Appointment1"/>
+        <healthcare:coveredBy rdf:resource="healthcare:Insurance1"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="healthcare:Srikanth">
+        <rdf:type rdf:resource="healthcare:Patient"/>
+        <healthcare:hasAppointment rdf:resource="healthcare:Appointment2"/>
+        <healthcare:coveredBy rdf:resource="healthcare:Insurance2"/>
+    </owl:NamedIndividual>
+
+    <!-- Appointment Individuals -->
+    <owl:NamedIndividual rdf:about="healthcare:Appointment1">
+        <rdf:type rdf:resource="healthcare:Appointment"/>
+        <healthcare:attendsAppointment rdf:resource="healthcare:Dr_Raj_Kumar"/>
+        <healthcare:resultsIn rdf:resource="healthcare:MedicalRecord1"/>
+    </owl:NamedIndividual>
+
+    <owl:NamedIndividual rdf:about="healthcare:Appointment2">
+        <rdf:type rdf:resource="healthcare:Appointment"/>
+    </owl:NamedIndividual>
+
+    <!-- Medical Record Individuals -->
+    <owl:NamedIndividual rdf:about="healthcare:MedicalRecord1">
+        <rdf:type rdf:resource="healthcare:MedicalRecord"/>
+    </owl:NamedIndividual>
+
+    <!-- Diagnosis Individual -->
+    <owl:NamedIndividual rdf:about="healthcare:Diabetes">
+        <rdf:type rdf:resource="healthcare:Diagnosis"/>
+    </owl:NamedIndividual>
+
+    <!-- Treatment Individual -->
+    <owl:NamedIndividual rdf:about="healthcare:Medication">
+        <rdf:type rdf:resource="healthcare:Treatment"/>
+    </owl:NamedIndividual>
+
+    <!-- Prescription Individual -->
+    <owl:NamedIndividual rdf:about="healthcare:Prescription1">
+        <rdf:type rdf:resource="healthcare:Prescription"/>
+    </owl:NamedIndividual>
+
+    <!-- Insurance Individuals -->
+    <owl:NamedIndividual rdf:about="healthcare:Insurance1">
+        <rdf:type rdf:resource="healthcare:Insurance"/>
+    </owl:NamedIndividual>
+    <owl:NamedIndividual rdf:about="healthcare:Insurance2">
+        <rdf:type rdf:resource="healthcare:Insurance"/>
+    </owl:NamedIndividual>
+
+    <!-- TimeSlot Individuals -->
+    <owl:NamedIndividual rdf:about="healthcare:timeslot1">
+        <rdf:type rdf:resource="healthcare:TimeSlot"/>
+    </owl:NamedIndividual>
+    <!-- Additions in the OWL file for consistency with XML -->
+
+    <!-- Hospital H2 Entity -->
+<owl:NamedIndividual rdf:about="#H2">
+    <rdf:type rdf:resource="#Hospital"/>
+    <name>City Hospital</name>
+    <hasDepartment rdf:resource="#D3"/>
+</owl:NamedIndividual>
+
+<!-- Department for H2 -->
+<owl:NamedIndividual rdf:about="#D3">
+    <rdf:type rdf:resource="#Department"/>
+    <name>General Medicine</name>
+</owl:NamedIndividual>
+
+<!-- Doctor DR2 Entity -->
+<owl:NamedIndividual rdf:about="#DR2">
+    <rdf:type rdf:resource="#Doctor"/>
+    <name>Dr. Anita Verma</name>
+    <specialization>General Medicine</specialization>
+    <worksAt rdf:resource="#H2"/>
+</owl:NamedIndividual>
+
+
+
+</rdf:RDF>

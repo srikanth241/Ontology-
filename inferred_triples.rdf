@@ -1,0 +1,438 @@
+@prefix ns1: <http://example.org/ontology#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://anonymous> a owl:Ontology .
+
+ns1:Ananya a ns1:Patient ;
+    ns1:hasAppointment ns1:Ananya_Appointment_2024-11-06 .
+
+ns1:Divya a ns1:Patient ;
+    ns1:hasAppointment ns1:Divya_Appointment_2024-10-20 .
+
+ns1:Dr._Aditi_Sharma a ns1:Doctor ;
+    ns1:specializedIn "Dermatology" ;
+    ns1:worksAt "IITM_Hospital" .
+
+ns1:Dr._Mukesh a ns1:Doctor ;
+    ns1:specializedIn "Endocrinology" ;
+    ns1:worksAt "IITM_Hospital" .
+
+ns1:Dr._Priya_Singh a ns1:Doctor ;
+    ns1:specializedIn "Orthopedics" ;
+    ns1:worksAt "City_Hospital" .
+
+ns1:Dr._Raj_Kumar a ns1:Doctor ;
+    ns1:specializedIn "Cardiology" ;
+    ns1:worksAt "IITM_Hospital" .
+
+ns1:Dr._Saraswati a ns1:Doctor ;
+    ns1:specializedIn "Neurology" ;
+    ns1:worksAt "IITM_Hospital" .
+
+ns1:Manish a ns1:Patient ;
+    ns1:hasAppointment ns1:Manish_Appointment_2024-11-03 .
+
+ns1:Ramesh a ns1:Patient ;
+    ns1:hasAppointment ns1:Ramesh_Appointment_2024-11-15 .
+
+ns1:Rohan a ns1:Patient ;
+    ns1:hasAppointment ns1:Rohan_Appointment_2024-11-05 .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2> a owl:Ontology .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#AcuteCondition> a owl:Class ;
+    rdfs:subClassOf <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Diagnosis> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Appointment1> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Appointment>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Appointment2> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Appointment>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Appointment3> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Appointment>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Cancer> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Diagnosis>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Cardiology> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Department>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Childcare> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Department>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#ChronicCondition> a owl:Class ;
+    rdfs:subClassOf <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Diagnosis> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Depression> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Diagnosis>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Diabetes> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Diagnosis>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Dr.Mustaq> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Doctor>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Dr_RajKumar> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Doctor>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Emergency> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Department>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Gynachology> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Department>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Hypertension> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Diagnosis>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#IITB_Hospital> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Hospital>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#IITM_Hospital> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Employee>,
+        <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Hospital>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Injury> a owl:Class ;
+    rdfs:subClassOf <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Diagnosis> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#MedeicalRecord1> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#MedicalRecord>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#MedeicalRecord2> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#MedicalRecord>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#MedeicalRecord3> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#MedicalRecord>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Medication> a owl:Class ;
+    rdfs:subClassOf <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Treatment> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#MentalHealthCondition> a owl:Class ;
+    rdfs:subClassOf <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Diagnosis> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Orthopedic> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Department>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Prescription1> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Prescription>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Prescription2> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Prescription>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Prescription3> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Prescription>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Radiology> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Department>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Raj_Kumari> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Nurse>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Sagar> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Nurse>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Sravan> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Patient>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Srikanth> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Patient>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Staff> a owl:Class ;
+    rdfs:subClassOf <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Employee> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Surgery> a owl:Class ;
+    rdfs:subClassOf <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Treatment> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#TB> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Diagnosis>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Therapy> a owl:Class ;
+    rdfs:subClassOf <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Treatment> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Treatment1> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Treatment>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Treatment2> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Treatment>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Treatment3> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Treatment>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Vaccination> a owl:Class ;
+    rdfs:subClassOf <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Treatment> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#coveredBy> a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Patient> ;
+    rdfs:range <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Insurance> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#diagnosedWith> a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Patient> ;
+    rdfs:range <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Diagnosis> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#hasDate> a owl:DatatypeProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Appointment> ;
+    rdfs:range xsd:string .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#hasName> a owl:DatatypeProperty ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Doctor> <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Nurse> <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Patient> ) ] ;
+    rdfs:range xsd:string .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#hasPolicyNumber> a owl:DatatypeProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Insurance> ;
+    rdfs:range xsd:string .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#hasTime> a owl:DatatypeProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#TimeSlot> ;
+    rdfs:range xsd:string .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#isEmployeeOf> a owl:ObjectProperty ;
+    owl:inverseOf <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#worksAt> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#isTreatedBy> a owl:ObjectProperty ;
+    owl:inverseOf <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#treatsPatient> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#timeslot1> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#TimeSlot>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#timeslot2> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#TimeSlot>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#timeslot3> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#TimeSlot>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#timeslot4> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#TimeSlot>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#timeslot5> a <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#TimeSlot>,
+        owl:NamedIndividual .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#treatedAt> a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Patient> ;
+    rdfs:range <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Hospital> .
+
+ns1:Ananya_Appointment_2024-11-06 ns1:appointmentDate "2024-11-06" ;
+    ns1:appointmentTime "11:30 AM" ;
+    ns1:hasDoctor ns1:Dr._Kavita_Nair ;
+    ns1:resultsIn "MedicalRecord22" .
+
+ns1:Divya_Appointment_2024-10-20 ns1:appointmentDate "2024-10-20" ;
+    ns1:appointmentTime "2:00 PM" ;
+    ns1:hasDoctor ns1:Dr._Nikhil_Shah ;
+    ns1:resultsIn "MedicalRecord21" .
+
+ns1:Dr._Anjali_Mehta a ns1:Doctor ;
+    ns1:specializedIn "Pediatrics" ;
+    ns1:worksAt "City_Hospital" .
+
+ns1:Dr._Arjun_Desai a ns1:Doctor ;
+    ns1:specializedIn "Pulmonology" ;
+    ns1:worksAt "IITM_Hospital" .
+
+ns1:Dr._Kavita_Nair a ns1:Doctor ;
+    ns1:specializedIn "Oncology" ;
+    ns1:worksAt "City_Hospital" .
+
+ns1:Dr._Maya_Kapoor a ns1:Doctor ;
+    ns1:specializedIn "Gastroenterology" ;
+    ns1:worksAt "City_Hospital" .
+
+ns1:Dr._Nikhil_Shah a ns1:Doctor ;
+    ns1:specializedIn "Rheumatology" ;
+    ns1:worksAt "IITM_Hospital" .
+
+ns1:Manish_Appointment_2024-11-03 ns1:appointmentDate "2024-11-03" ;
+    ns1:appointmentTime "10:00 AM" ;
+    ns1:hasDoctor ns1:Dr._Arjun_Desai ;
+    ns1:resultsIn "MedicalRecord20" .
+
+ns1:Ramesh_Appointment_2024-11-15 ns1:appointmentDate "2024-11-15" ;
+    ns1:appointmentTime "1:00 PM" ;
+    ns1:hasDoctor ns1:Dr._Maya_Kapoor ;
+    ns1:resultsIn "MedicalRecord23" .
+
+ns1:Rohan_Appointment_2024-11-05 ns1:appointmentDate "2024-11-05" ;
+    ns1:appointmentTime "2:00 PM" ;
+    ns1:hasDoctor ns1:Dr._Anjali_Mehta ;
+    ns1:resultsIn "MedicalRecord4" .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#appointmentScheduledIn> a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Appointment> ;
+    rdfs:range <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#TimeSlot> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#assists> a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Nurse> ;
+    rdfs:range <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Doctor> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#attendsAppointment> a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Doctor> ;
+    rdfs:range <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Appointment> ;
+    owl:inverseOf <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#isAttendedBy> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#locatedIn> a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Department> ;
+    rdfs:range <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Hospital> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#prescribedby> a owl:ObjectProperty ;
+    owl:inverseOf <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#prescribes> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#prescribes> a owl:InverseFunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Doctor> ;
+    rdfs:range <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Prescription> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#receivesTreatment> a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Patient> ;
+    rdfs:range <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Treatment> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#resultOf> a owl:ObjectProperty ;
+    owl:inverseOf <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#resultsIn> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#specializedIn> a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Doctor> ;
+    rdfs:range <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Department> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Insurance> a owl:Class .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#assignedToRoom> a owl:ObjectProperty ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Nurse> <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Patient> ) ] ;
+    rdfs:range <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Room> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#hasAppointment> a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Patient> ;
+    rdfs:range <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Appointment> ;
+    owl:inverseOf <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#isAppointmentOf> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#hasEmployee> a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Hospital> ;
+    rdfs:range <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Employee> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#resultsIn> a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Appointment> ;
+    rdfs:range <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#MedicalRecord> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#treatsPatient> a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Doctor> ;
+    rdfs:range <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Patient> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Room> a owl:Class .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#isAttendedBy> a owl:ObjectProperty .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#worksAt> a owl:ObjectProperty ;
+    rdfs:domain <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Employee> ;
+    rdfs:range <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Hospital> .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Prescription> a owl:Class ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onClass <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Doctor> ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#prescribedby> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ] .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#isAppointmentOf> a owl:ObjectProperty .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#MedicalRecord> a owl:Class ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#resultOf> ;
+            owl:someValuesFrom <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Appointment> ],
+        [ a owl:Restriction ;
+            owl:onClass <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Appointment> ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#isAppointmentOf> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ] .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Nurse> a owl:Class ;
+    rdfs:subClassOf <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Employee> ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#assists> ;
+            owl:someValuesFrom <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Doctor> ],
+        [ a owl:Restriction ;
+            owl:onClass <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Hospital> ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#worksAt> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "5"^^xsd:nonNegativeInteger ;
+            owl:onClass <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Room> ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#assignedToRoom> ] .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Employee> a owl:Class ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#worksAt> ;
+            owl:someValuesFrom <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Hospital> ] .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#TimeSlot> a owl:Class .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Department> a owl:Class ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onClass <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Hospital> ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#locatedIn> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ] .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Hospital> a owl:Class ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#hasEmployee> ;
+            owl:someValuesFrom <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Doctor> ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Doctor> ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#hasEmployee> ] .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Treatment> a owl:Class .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Diagnosis> a owl:Class .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Appointment> a owl:Class ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#appointmentScheduledIn> ;
+            owl:someValuesFrom <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#TimeSlot> ],
+        [ a owl:Restriction ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#isAppointmentOf> ;
+            owl:someValuesFrom <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Patient> ],
+        [ a owl:Restriction ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#isAttendedBy> ;
+            owl:someValuesFrom <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Doctor> ],
+        [ a owl:Restriction ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#resultsIn> ;
+            owl:someValuesFrom <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#MedicalRecord> ],
+        [ a owl:Restriction ;
+            owl:onClass <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Patient> ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#isAppointmentOf> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ],
+        [ a owl:Restriction ;
+            owl:onClass <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Doctor> ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#isAttendedBy> ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ] .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Patient> a owl:Class ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#hasAppointment> ;
+            owl:someValuesFrom <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Appointment> ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Appointment> ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#hasAppointment> ],
+        [ a owl:Restriction ;
+            owl:minQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Treatment> ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#receivesTreatment> ],
+        [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Room> ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#assignedToRoom> ] .
+
+<http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Doctor> a owl:Class ;
+    rdfs:subClassOf <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Employee> ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:maxQualifiedCardinality "100"^^xsd:nonNegativeInteger ;
+            owl:onClass <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Appointment> ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#attendsAppointment> ],
+        [ a owl:Restriction ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#specializedIn> ;
+            owl:someValuesFrom <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Department> ],
+        [ a owl:Restriction ;
+            owl:onProperty <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#treatsPatient> ;
+            owl:someValuesFrom <http://www.semanticweb.org/dhanushsirigineedi/ontologies/2024/9/untitled-ontology-2#Patient> ] .
+
